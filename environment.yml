@@ -1,0 +1,21 @@
+name: resolvenyc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ipykernel
+  - jupyterlab
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - scipy
+  - statsmodels
+  - pytest
+  - pip
+  - xgboost
+  - "transformers>=4.36,<5"
+  - accelerate
+  - pip:
+      - cookiecutter-data-science

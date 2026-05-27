@@ -1,0 +1,13 @@
+repos:
+  # Basic Python formatting/linting. Feel free to extend or change as
+  # the project tech stack becomes clearer.
+  - repo: https://github.com/psf/black
+    rev: 24.3.0
+    hooks:
+      - id: black
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.8
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format

@@ -1,0 +1,16 @@
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+.env
+.env.*
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+src/resolve_nyc.egg-info/*

@@ -1,0 +1,36 @@
+[project]
+name = "resolve-nyc"
+version = "0.1.0"
+description = "CSCI 1910S26 ResolveNYC: 311 Service Request Outcomes / Resolution Time"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "ResolveNYC Team" },
+]
+license = { text = "MIT" }
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "torch",
+  "cookiecutter-data-science",
+  "transformers>=4.36,<5",
+  "accelerate",
+  "xgboost",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
